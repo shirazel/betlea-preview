@@ -1179,6 +1179,25 @@ html body .tf-chip{border-color:#E7B9BE !important; color:#A8505A !important}
 <style>/* phone: kind-words filter in one row */
 @media (max-width:600px){ html body .testi-filter{display:flex !important; flex-wrap:nowrap !important; justify-content:safe center !important; gap:6px !important; overflow-x:auto !important; scrollbar-width:none !important; padding-bottom:2px} html body .testi-filter::-webkit-scrollbar{display:none} html body .testi-filter .tf-chip{flex:0 0 auto !important; white-space:nowrap !important; font-size:.84rem !important; padding-inline:12px !important; min-height:40px !important} }
 </style>
+<style>/* phone: book section in one column (was squeezed into two) */
+@media (max-width:760px){
+ html body #book .book-layout{grid-template-columns:minmax(0,1fr) !important; gap:18px !important}
+ html body #book .book-layout > *{min-width:0 !important}
+ html body #book .book-layout img{max-width:230px !important; margin-inline:auto !important; display:block}
+ html body #book .buy-box{max-width:360px; margin-inline:auto}
+ html body #book .buy-box .btn{white-space:normal !important; width:100% !important}
+}
+</style>
+<style>/* phone: popup stacked - Avichai small on top, text full width */
+@media (max-width:600px){
+ html body .nl-pop{flex-direction:column !important; align-items:stretch !important; gap:6px !important; padding:18px 18px 18px !important; width:calc(100vw - 32px) !important}
+ html body .nl-pop .nl-avichai{order:0 !important; align-self:center !important; width:72px !important; height:84px !important; margin-top:-56px !important}
+ html body .nl-pop .nl-body{order:1 !important; text-align:center}
+ html body .nl-pop .nl-body h2{padding-inline-start:0 !important; font-size:1.2rem !important; margin-bottom:6px !important}
+ html body .nl-pop .nl-body p{font-size:.92rem !important; line-height:1.6 !important}
+ html body .nl-pop .newsletter input, html body .nl-pop .newsletter .btn{min-height:44px !important}
+}
+</style>
 </head>
 <body>
 <header class="site">

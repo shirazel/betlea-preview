@@ -898,6 +898,16 @@ footer ul.ft-nav li{break-inside:avoid}
 <style>/* content-world strip flipped: rounded corners on top, flat bottom */
 @media (min-width:761px){ html[data-page] body nav.main-nav{border-radius:18px 18px 0 0 !important} }
 </style>
+<style>/* phone: popup stacked - Avichai small on top, text full width */
+@media (max-width:600px){
+ html body .nl-pop{flex-direction:column !important; align-items:stretch !important; gap:6px !important; padding:18px 18px 18px !important; width:calc(100vw - 32px) !important}
+ html body .nl-pop .nl-avichai{order:0 !important; align-self:center !important; width:72px !important; height:84px !important; margin-top:-56px !important}
+ html body .nl-pop .nl-body{order:1 !important; text-align:center}
+ html body .nl-pop .nl-body h2{padding-inline-start:0 !important; font-size:1.2rem !important; margin-bottom:6px !important}
+ html body .nl-pop .nl-body p{font-size:.92rem !important; line-height:1.6 !important}
+ html body .nl-pop .newsletter input, html body .nl-pop .newsletter .btn{min-height:44px !important}
+}
+</style>
 </head>
 <body>
 
