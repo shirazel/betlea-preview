@@ -1335,6 +1335,11 @@ html body header.site{view-transition-name:bl-header}
 html body header.site .brand-mark .bm-text{align-self:center !important}
 ::view-transition-group(bl-header), ::view-transition-old(bl-header), ::view-transition-new(bl-header){animation:none !important}
 </style>
+<style>/* book header tidy: white band behind the pink menu, divider between logo and title */
+html body nav.main-nav{box-shadow:0 0 0 100vmax #fff !important}
+html body header.site .brand-mark .bm-text{padding-inline-start:16px !important; border-inline-start:1px solid #D6E8DF !important}
+@media (max-width:600px){ html body header.site .brand-mark .bm-text{padding-inline-start:10px !important} }
+</style>
 </head>
 <body>
 <header class="site">
