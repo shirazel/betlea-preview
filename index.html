@@ -1238,6 +1238,13 @@ html body #catalog .svc-body, html body #catalog .svc-body p{line-height:1.65 !i
 html body #catalog .service h3{margin-top:4px !important}
 </style>
 <style>/* dark mode option removed */ html body #themeToggle{display:none !important}</style>
+<style>/* WhatsApp: labeled pill on desktop */
+@media (min-width:761px){
+ html body a.wa-float{width:auto !important; height:54px !important; border-radius:999px !important; padding:0 22px 0 18px !important; gap:10px !important; flex-direction:row-reverse !important; font-weight:700 !important; font-size:16px !important; box-shadow:0 12px 26px -10px rgba(18,140,70,.6) !important; transition:transform .2s ease}
+ html body a.wa-float::before{content:"דברו איתי בוואטסאפ"; color:#fff; white-space:nowrap; font-family:inherit}
+ html body a.wa-float:hover{transform:translateY(-2px)}
+}
+</style>
 </head>
 <body>
 <header class="site">
