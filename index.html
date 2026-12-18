@@ -1203,6 +1203,17 @@ html body section.room-soft:not(.res-page), html body section.room-sage, html bo
 <style>/* footer divider line white */
 html body footer .footer-bottom{border-top-color:#fff !important}
 </style>
+<style>/* sample updates cards */
+html body .upd-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px}
+@media (max-width:900px){ html body .upd-grid{grid-template-columns:minmax(0,1fr); gap:14px} }
+html body .upd-card{background:#fff; border:1px solid #D6E8DF; border-radius:18px; padding:22px 22px 20px; display:flex; flex-direction:column; gap:10px; box-shadow:0 10px 24px -18px rgba(2,61,39,.35); text-align:right}
+html body .upd-meta{display:flex; align-items:center; justify-content:space-between; gap:8px; font-size:.82rem}
+html body .upd-tag{background:#FBEFF0; color:#A8505A; border:1px solid #E7B9BE; border-radius:999px; padding:3px 12px; font-weight:700}
+html body .upd-date{color:var(--fg-muted)}
+html body .upd-card h3{margin:2px 0 0; font-size:1.12rem; line-height:1.35}
+html body .upd-card p{margin:0; font-size:.95rem; line-height:1.65; color:var(--fg-muted); flex:1}
+html body .upd-link{align-self:flex-start; font-weight:700; color:var(--brand); text-decoration:underline; text-underline-offset:4px; font-size:.92rem; min-height:32px; display:inline-flex; align-items:center}
+</style>
 </head>
 <body>
 <header class="site">
@@ -1548,7 +1559,13 @@ html body footer .footer-bottom{border-top-color:#fff !important}
         <h2 data-t="h2-20">משולחן העבודה של בית לא״ה</h2>
         <p class="lead" style="margin-inline:auto" data-t="h2-21">עדכונים בדבר תהליכי התפתחות מקצועית, קורסים דיגיטליים, פרסומים, הודעות ובשורות משמחות.</p>
       </div>
-      <div class="empty-state" style="margin-top:28px">כאן יופיעו העדכונים החדשים.</div>
+      <!-- SAMPLE_UPDATES: example cards for the preview only. Remove before going live. -->
+      <div class="upd-grid" style="margin-top:28px">
+        <article class="upd-card"><div class="upd-meta"><span class="upd-tag">קורס דיגיטלי</span><span class="upd-date">דצמבר 2026</span></div><h3>בקרוב: קורסי מדף ללמידה עצמית</h3><p>קורסים דיגיטליים קצרים בפדגוגיה, חינוך-טיפול והתנהגות, בתשלום סמלי ובקצב שלכם. ההרשמה תיפתח בקרוב.</p><a class="upd-link" href="index.html#catalog">לפרטים &larr;</a></article>
+        <article class="upd-card"><div class="upd-meta"><span class="upd-tag">ספר חדש</span><span class="upd-date">נובמבר 2026</span></div><h3>"אין אחר שיחנך" יצא לאור</h3><p>ספרו של אביחי בן לאה על חינוך בישראל, עם פתקים לקריאה, לחשיבה ולכתיבה אישית. אפשר להזמין עותק עם משלוח עד הבית.</p><a class="upd-link" href="book.html">להזמנת הספר &larr;</a></article>
+        <article class="upd-card"><div class="upd-meta"><span class="upd-tag">הסכת</span><span class="upd-date">כל שבוע</span></div><h3>פרק חדש בהסכת בכל שבוע</h3><p>שיחות על חינוך, הוראה וזהות מקצועית. הפרקים עולים ליוטיוב ולספוטיפיי, ואפשר לקבל אותם ישר למייל.</p><a class="upd-link" href="videos.html">להאזנה &larr;</a></article>
+      </div>
+      <div class="empty-state" hidden style="margin-top:28px">כאן יופיעו העדכונים החדשים.</div>
     </div>
   </section>
 
