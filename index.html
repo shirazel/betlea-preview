@@ -1226,6 +1226,16 @@ html body header.site{view-transition-name:bl-header}
 html body header.site .brand-mark .bm-text{align-self:center !important}
 ::view-transition-group(bl-header), ::view-transition-old(bl-header), ::view-transition-new(bl-header){animation:none !important}
 </style>
+<style>/* new illustrations hug the card edge */
+html body .svc-photo[src*="-v2"]{object-position:right center !important}
+</style>
+<style>/* service cards a bit more compact */
+html body #catalog .service{padding:18px 20px 20px !important; gap:6px !important}
+html body #catalog .service .svc-photo{height:112px !important; width:190px !important}
+html body #catalog .svc-body:not(.is-open):not(.is-short){max-height:4.95em !important}
+html body #catalog .svc-body, html body #catalog .svc-body p{line-height:1.65 !important}
+html body #catalog .service h3{margin-top:4px !important}
+</style>
 </head>
 <body>
 <header class="site">
@@ -1377,7 +1387,7 @@ html body header.site .brand-mark .bm-text{align-self:center !important}
 
         <div class="service" data-audience="institutions">
           <span class="chip">למוסדות</span>
-          <img class="svc-photo" src="img/catalog-art-800.webp" srcset="img/catalog-art-480.webp 480w, img/catalog-art-800.webp 800w, img/catalog-art-1100.webp 1100w, img/catalog-art.webp 2000w" sizes="360px" loading="lazy" decoding="async" alt="" width="2000" height="667">
+          <img class="svc-photo" src="img/catalog-art-v2-800.webp" srcset="img/catalog-art-v2-480.webp 480w, img/catalog-art-v2-800.webp 800w, img/catalog-art-v2-1100.webp 1100w, img/catalog-art-v2.webp 2000w" sizes="360px" loading="lazy" decoding="async" alt="" width="2000" height="667">
           <h3><span class="owl-badge" aria-hidden="true"><span class="owl-mark"></span></span>הכשרות והתפתחות מקצועית</h3>
           <p>קורסים והשתלמויות לחדרי המורים ולקבוצות מיקוד לפי התאמה וצורך. הנושאים: פדגוגיה של מיומנויות, פדגוגיה דיפרנציאלית, רב-תחומיות, פדגוגיה טיפולית, פסיכו-פדגוגיה, למידה חברתית-רגשית (SEL), עיצוב אוניברסלי בלמידה (UDL), טיפול בהתנגדויות, עבודה עם התנהגויות מאתגרות (עיצוב התנהגות), הכשרה של מורי שח״ר וחנ״מ, הכשרת בעלי תפקידים, אימון פדגוגי מעשי בכיתות, הדגמה של שיעורים, פרקטיקות יישומיות, עבודה עם הורים, סדנות, קהילות מקצועיות ומו״פ (מחקר וביקורת).</p>
           <p>למורים מוצעות סדנות להתנסות, לאימון ולהכשרה בכלים ובגישות מגוונות, לרבות טיפול בהתנגדויות, עיצוב התנהגותי ומיומנויות הוראה מותאמות למורכבות ולהטרוגניות. מטרתן להצית את ״הליבידו החינוכי״ ולהקל על ההתמודדות עם ״הכאב החינוכי״.</p>
@@ -1386,7 +1396,7 @@ html body header.site .brand-mark .bm-text{align-self:center !important}
 
         <div class="service" data-audience="institutions">
           <span class="chip">למוסדות</span>
-          <img class="svc-photo" src="img/svc-consulting-800.webp" srcset="img/svc-consulting-480.webp 480w, img/svc-consulting-800.webp 800w, img/svc-consulting-1100.webp 1100w, img/svc-consulting.webp 2000w" sizes="360px" loading="lazy" decoding="async" alt="" width="2000" height="667">
+          <img class="svc-photo" src="img/svc-consulting-v2-800.webp" srcset="img/svc-consulting-v2-480.webp 480w, img/svc-consulting-v2-800.webp 800w, img/svc-consulting-v2-1100.webp 1100w, img/svc-consulting-v2.webp 2000w" sizes="360px" loading="lazy" decoding="async" alt="" width="2000" height="667">
           <h3><span class="owl-badge" aria-hidden="true"><span class="owl-mark"></span></span>ייעוץ ארגוני-פדגוגי</h3>
           <p>ליווי והנחיה של מנהל/ת ו/או של בעלי תפקידים, הגדרות תפקיד, ממשקי עבודה, סדירויות, תהליכי עומק לשיפור יחסים בצוות, אתיקה, חוסן (פרופסיונלי) ותפישת תפקיד, כתיבה של חזון, מעבר למבנה עבודה ברצף שש-שנתי, מיפוי ארגוני ושיקום בתי ספר אדומים.</p>
           <p>למנהלים מוצע ייעוץ ארגוני צמוד המלווה בבניית חזון, במיצוב הארגון ובטיפול במצבי משבר.</p>
@@ -1395,7 +1405,7 @@ html body header.site .brand-mark .bm-text{align-self:center !important}
 
         <div class="service" data-audience="individuals">
           <span class="chip">לאנשי חינוך</span>
-          <img class="svc-photo" src="img/svc-coaching-800.webp" srcset="img/svc-coaching-480.webp 480w, img/svc-coaching-800.webp 800w, img/svc-coaching-1100.webp 1100w, img/svc-coaching.webp 2000w" sizes="360px" loading="lazy" decoding="async" alt="" width="2000" height="667">
+          <img class="svc-photo" src="img/svc-coaching-v2-800.webp" srcset="img/svc-coaching-v2-480.webp 480w, img/svc-coaching-v2-800.webp 800w, img/svc-coaching-v2-1100.webp 1100w, img/svc-coaching-v2.webp 2000w" sizes="360px" loading="lazy" decoding="async" alt="" width="2000" height="667">
           <h3><span class="owl-badge" aria-hidden="true"><span class="owl-mark"></span></span>אימון אישי לאנשי חינוך</h3>
           <p>ליווי אישי למורים, למחנכים, לבעלי תפקידים ולמנהלים בהתמודדות היומיומית עם האתגרים ובפיתוח הזהות החינוכית האישית ודרכי הפעולה.</p>
           <a href="#contact">לפרטים ולתיאום ←</a>
@@ -1403,7 +1413,7 @@ html body header.site .brand-mark .bm-text{align-self:center !important}
 
         <div class="service" data-audience="individuals">
           <span class="chip">לאנשי חינוך</span>
-          <img class="svc-photo" src="img/svc-communities-800.webp" srcset="img/svc-communities-480.webp 480w, img/svc-communities-800.webp 800w, img/svc-communities-1100.webp 1100w, img/svc-communities.webp 2000w" sizes="360px" loading="lazy" decoding="async" alt="" width="2000" height="667">
+          <img class="svc-photo" src="img/svc-communities-v2-800.webp" srcset="img/svc-communities-v2-480.webp 480w, img/svc-communities-v2-800.webp 800w, img/svc-communities-v2-1100.webp 1100w, img/svc-communities-v2.webp 2000w" sizes="360px" loading="lazy" decoding="async" alt="" width="2000" height="667">
           <h3><span class="owl-badge" aria-hidden="true"><span class="owl-mark"></span></span>קהילות מקצועיות מלוות</h3>
           <p>קבוצות למידה עמיתים סביב נושא משותף, עם מפגשים סדירים וליווי לאורך זמן.</p>
           <a href="#contact">לפרטים ולתיאום ←</a>
@@ -1411,7 +1421,7 @@ html body header.site .brand-mark .bm-text{align-self:center !important}
 
         <div class="service" data-audience="institutions individuals">
           <span class="chip">למוסדות ולאנשי חינוך</span>
-          <img class="svc-photo" src="img/svc-content-800.webp" srcset="img/svc-content-480.webp 480w, img/svc-content-800.webp 800w, img/svc-content-1100.webp 1100w, img/svc-content.webp 2000w" sizes="360px" loading="lazy" decoding="async" alt="" width="2000" height="667">
+          <img class="svc-photo" src="img/svc-content-v2-800.webp" srcset="img/svc-content-v2-480.webp 480w, img/svc-content-v2-800.webp 800w, img/svc-content-v2-1100.webp 1100w, img/svc-content-v2.webp 2000w" sizes="360px" loading="lazy" decoding="async" alt="" width="2000" height="667">
           <h3><span class="owl-badge" aria-hidden="true"><span class="owl-mark"></span></span>פיתוח תוכן חינוכי/פדגוגי</h3>
           <p>כתיבה של תכניות מקור, פיתוח חומרי הוראה-למידה-הערכה, כתיבת תוכן לאתרים, פיתוח כלים דיגיטליים, חומרי לימוד וכל תוכן רלוונטי לרשתות חינוך, לחברות בעלות עניין בחינוך ולבתי הספר.</p>
           <a href="#contact">לפרטים ולתיאום ←</a>
@@ -1419,7 +1429,7 @@ html body header.site .brand-mark .bm-text{align-self:center !important}
 
         <div class="service" data-audience="institutions">
           <span class="chip">למוסדות</span>
-          <img class="svc-photo" src="img/svc-special-800.webp" srcset="img/svc-special-480.webp 480w, img/svc-special-800.webp 800w, img/svc-special-1100.webp 1100w, img/svc-special.webp 2000w" sizes="360px" loading="lazy" decoding="async" alt="" width="2000" height="667">
+          <img class="svc-photo" src="img/svc-special-v2-800.webp" srcset="img/svc-special-v2-480.webp 480w, img/svc-special-v2-800.webp 800w, img/svc-special-v2-1100.webp 1100w, img/svc-special-v2.webp 2000w" sizes="360px" loading="lazy" decoding="async" alt="" width="2000" height="667">
           <h3><span class="owl-badge" aria-hidden="true"><span class="owl-mark"></span></span>ליווי מסגרות ייחודיות</h3>
           <p>מכללות, אוניברסיטות, יחידות לקידום נוער, רשתות חינוך, צוותי כיתות ייחודיות (מחוננים, שח״ר, חנ״מ, טכנולוגיות וכו׳).</p>
           <a href="#contact">לפרטים ולתיאום ←</a>
@@ -1427,7 +1437,7 @@ html body header.site .brand-mark .bm-text{align-self:center !important}
 
         <div class="service" data-audience="institutions">
           <span class="chip">למוסדות</span>
-          <img class="svc-photo" src="img/svc-students-800.webp" srcset="img/svc-students-480.webp 480w, img/svc-students-800.webp 800w, img/svc-students-1100.webp 1100w, img/svc-students.webp 2000w" sizes="360px" loading="lazy" decoding="async" alt="" width="2000" height="667">
+          <img class="svc-photo" src="img/svc-students-v2-800.webp" srcset="img/svc-students-v2-480.webp 480w, img/svc-students-v2-800.webp 800w, img/svc-students-v2-1100.webp 1100w, img/svc-students-v2.webp 2000w" sizes="360px" loading="lazy" decoding="async" alt="" width="2000" height="667">
           <h3><span class="owl-badge" aria-hidden="true"><span class="owl-mark"></span></span>סדנות לתלמידים</h3>
           <p>מוצעות סדנות לחיזוק הביטחון הלימודי והאישיותי, הוראה מתקנת, מניעת התנהגויות סיכון, חלימה, שייכות ומשמעות.</p>
           <a href="#contact">לפרטים ולתיאום ←</a>
@@ -1435,7 +1445,7 @@ html body header.site .brand-mark .bm-text{align-self:center !important}
 
         <div class="service" data-audience="families">
           <span class="chip">למשפחות</span>
-          <img class="svc-photo" src="img/svc-families-800.webp" srcset="img/svc-families-480.webp 480w, img/svc-families-800.webp 800w, img/svc-families-1100.webp 1100w, img/svc-families.webp 2000w" sizes="360px" loading="lazy" decoding="async" alt="" width="2000" height="667">
+          <img class="svc-photo" src="img/svc-families-v2-800.webp" srcset="img/svc-families-v2-480.webp 480w, img/svc-families-v2-800.webp 800w, img/svc-families-v2-1100.webp 1100w, img/svc-families-v2.webp 2000w" sizes="360px" loading="lazy" decoding="async" alt="" width="2000" height="667">
           <h3><span class="owl-badge" aria-hidden="true"><span class="owl-mark"></span></span>ליווי משפחות</h3>
           <p>מוצע ליווי טיפולי המסייע להתמודד עם מתבגרים בהדרה ובסיכון וכן בעלי לקויות למידה ומוסחי קשב.</p>
           <a href="#contact">לפרטים ולתיאום ←</a>
@@ -1443,7 +1453,7 @@ html body header.site .brand-mark .bm-text{align-self:center !important}
 
         <div class="service" data-audience="individuals institutions">
           <span class="chip chip-dev">בקרוב</span>
-          <img class="svc-photo" src="img/svc-courses-800.webp" srcset="img/svc-courses-480.webp 480w, img/svc-courses-800.webp 800w, img/svc-courses-1100.webp 1100w, img/svc-courses.webp 2000w" sizes="360px" loading="lazy" decoding="async" alt="" width="2000" height="667">
+          <img class="svc-photo" src="img/svc-courses-v2-800.webp" srcset="img/svc-courses-v2-480.webp 480w, img/svc-courses-v2-800.webp 800w, img/svc-courses-v2-1100.webp 1100w, img/svc-courses-v2.webp 2000w" sizes="360px" loading="lazy" decoding="async" alt="" width="2000" height="667">
           <h3><span class="owl-badge" aria-hidden="true"><span class="owl-mark"></span></span>קורסי מדף</h3>
           <p>בקרוב - קורסים דיגיטליים ללמידה עצמית ולהתפתחות לפי קטגוריות שונות: פדגוגיה, חינוך-טיפול, התנהגות. הקורסים בתשלום סמלי וללא אקרדיטציה. מאפשרים למורים אחראיים ורציניים להתקדם ולהתפתח מבחירה.</p>
           <a href="#contact">לעדכון כשייפתח ←</a>
