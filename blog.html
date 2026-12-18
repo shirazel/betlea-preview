@@ -917,6 +917,14 @@ html body footer .footer-bottom{border-top-color:#fff !important}
 html body footer{padding-bottom:0 !important}
 html body footer .footer-bottom{position:relative; background:#fff !important; border-top:0 !important; box-shadow:0 0 0 100vmax #fff; clip-path:inset(0 -100vmax); padding-top:16px !important; padding-bottom:16px !important; margin-bottom:0 !important}
 </style>
+<style>/* same logo everywhere + header stays still during page transition */
+html body header.site .brand-mark{padding-top:0 !important; padding-bottom:0 !important}
+html body header.site .brand-mark{align-self:flex-start !important; align-items:flex-start !important}
+html body header.site .brand-mark img{width:110px !important; height:64px !important; object-fit:fill !important; margin:0 !important; flex-shrink:0 !important; align-self:flex-start !important}
+html body header.site{view-transition-name:bl-header}
+html body header.site .brand-mark .bm-text{align-self:center !important}
+::view-transition-group(bl-header), ::view-transition-old(bl-header), ::view-transition-new(bl-header){animation:none !important}
+</style>
 </head>
 <body>
 
