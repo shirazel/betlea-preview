@@ -101,5 +101,6 @@
 <footer>© 2026 בית לא״ה. כל הזכויות שמורות.</footer>
 <script src="a11y.js?v=2" defer></script>
 <script src="nav-memory.js?v=1"></script>
+<script>/* "חזרה לאתר" returns to the exact spot you came from */document.querySelectorAll("a.back, a.brand").forEach(function(a){a.addEventListener("click",function(e){try{var r=document.referrer&&new URL(document.referrer);if(r&&r.origin===location.origin&&history.length>1){e.preventDefault();history.back();}}catch(err){}});});</script>
 </body>
 </html>
