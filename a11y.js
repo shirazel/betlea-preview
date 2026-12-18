@@ -6,7 +6,7 @@
   try{ state = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; }catch(e){ state = {}; }
 
   var css = ''
-  + '.a11y-btn{position:fixed;right:20px;bottom:20px;z-index:9998;width:52px;height:52px;border-radius:50%;border:0;background:#025537;color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:0 6px 16px -6px rgba(2,61,39,.55)}'
+  + '.a11y-btn{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:9998;width:56px;height:56px;border-radius:50%;border:0;background:#025537;color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:0 6px 16px -6px rgba(2,61,39,.55)}'
   + '.a11y-btn:hover{background:#013D27}'
   + '.a11y-btn:focus-visible,.a11y-panel button:focus-visible{outline:3px solid #E7B9BE;outline-offset:3px}'
   + '.a11y-panel{position:fixed;right:20px;bottom:82px;z-index:9999;width:290px;max-width:calc(100vw - 40px);max-height:calc(100vh - 110px);overflow:auto;background:#fff;color:#1F2A24;border:1px solid #D6E8DF;border-radius:18px;box-shadow:0 18px 40px -18px rgba(2,61,39,.45);padding:16px;font-family:inherit;direction:rtl;text-align:right}'
@@ -37,7 +37,7 @@
   + 'html.a11y-still *, html.a11y-still *::before, html.a11y-still *::after{animation:none !important;transition:none !important;scroll-behavior:auto !important}'
   + 'html.a11y-still [data-reveal]{opacity:1 !important;transform:none !important}'
   + 'html.a11y-cursor, html.a11y-cursor *{cursor:url("data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'40\' height=\'40\' viewBox=\'0 0 24 24\'%3E%3Cpath d=\'M4 2l16 9-7 2-3 7z\' fill=\'%23000\' stroke=\'%23fff\' stroke-width=\'1.5\'/%3E%3C/svg%3E") 4 2, auto !important}'
-  + '@media (max-width:600px){.a11y-btn{right:14px;bottom:14px;width:48px;height:48px}.a11y-panel{right:14px;bottom:70px}}'
+  + '@media (max-width:600px){.a11y-panel{right:14px;bottom:86px}}'
   + '@media print{.a11y-btn,.a11y-panel{display:none !important}}';
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
 
