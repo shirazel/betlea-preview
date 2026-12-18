@@ -1354,6 +1354,18 @@ html body nav.main-nav a.is-active, html body header.site nav.main-nav a.is-acti
 html body nav.main-nav a.nav-order{background:#A8505A !important; color:#fff !important; box-shadow:0 4px 12px -6px rgba(168,80,90,.55) !important}
 html body nav.main-nav a.nav-order:hover{background:#8E3F48 !important; color:#fff !important}
 </style>
+<style>/* about the book: clamp text to the height of Avichai's illustration + read more */
+html body .lp-about-book.is-clamped{overflow:hidden}
+html body section#about-book{padding-bottom:0 !important}
+html body section#about-book .lp-author{align-items:end !important}
+html body section#about-book .lp-author.is-open{align-items:start !important}
+html body section#about-book .lp-about-col{align-self:start; padding-bottom:28px}
+html body section#about-book .lp-avichai{display:block; margin-bottom:0 !important}
+html body section#about-book .lp-author{margin-bottom:0 !important; padding-bottom:0 !important}
+html body section#about-book .lp-avichai{transform:none !important; position:static !important}
+html body .lp-about-more{display:inline-block; margin-top:10px; background:none; border:0; padding:0; font-family:inherit; font-size:1rem; font-weight:700; color:#025537; cursor:pointer; text-decoration:underline; text-underline-offset:4px}
+html body .lp-about-more:hover{color:#A8505A}
+</style>
 </head>
 <body>
 <header class="site">
@@ -1738,5 +1750,32 @@ html body nav.main-nav a.nav-order:hover{background:#8E3F48 !important; color:#f
   window.addEventListener('scroll', upd, {passive:true}); window.addEventListener('resize', upd); upd();
 })();</script>
 <script>(function(){ function set(){ var h=document.querySelector('header'); if(h) document.documentElement.style.setProperty('--bk-off', Math.round(h.getBoundingClientRect().height+12)+'px'); } set(); addEventListener('resize', set); addEventListener('load', set); })();</script>
+<script>/* about the book: "read more" where the illustration ends */
+(function(){
+  var box=document.querySelector('.lp-about-book'), img=document.querySelector('.lp-avichai'); if(!box||!img) return;
+  var btn=document.createElement('button'); btn.type='button'; btn.className='lp-about-more'; btn.textContent='קראו עוד'; btn.setAttribute('aria-expanded','false');
+  var col=document.createElement('div'); col.className='lp-about-col'; box.before(col); col.appendChild(box); col.appendChild(btn); var open=false;
+  function fit(){
+    if(open) return;
+    box.style.maxHeight=''; box.classList.remove('is-clamped');
+    var stacked = window.innerWidth < 761;
+    var limit = stacked ? 300 : img.getBoundingClientRect().height - 36;
+    if(box.scrollHeight > limit + 40){
+      var top=box.getBoundingClientRect().top, cut=0;
+      [].forEach.call(box.children,function(p){ var b=p.getBoundingClientRect().bottom-top; if(b<=limit) cut=b; });
+      if(!cut) cut=limit;
+      box.style.maxHeight=Math.ceil(cut)+'px'; box.classList.add('is-clamped'); btn.hidden=false; }
+    else btn.hidden=true;
+  }
+  btn.addEventListener('click',function(){
+    open=!open; box.closest('.lp-author').classList.toggle('is-open',open);
+    if(open){ box.style.maxHeight=''; box.classList.remove('is-clamped'); btn.textContent='הצג פחות'; }
+    else { btn.textContent='קראו עוד'; fit(); box.scrollIntoView({block:'start',behavior:'smooth'}); }
+    btn.setAttribute('aria-expanded',String(open));
+  });
+  if(img.complete) fit(); else img.addEventListener('load',fit);
+  window.addEventListener('resize',fit); if(document.fonts) document.fonts.ready.then(fit);
+})();
+</script>
 </body>
 </html>
